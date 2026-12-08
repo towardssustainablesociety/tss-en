@@ -2,6 +2,7 @@
 # The build script is shared with the Swedish version and is fetched from tss-sv,
 # so the two language versions are always built the same way.
 # --sprak gives every page the link to the same page in Swedish, hreflang and the link to the language choice on www.
+# After publishing, changed pages are submitted to IndexNow (Bing and others). The build compares with sidor.json on the published site.
 name: Build and publish
 
 on:
@@ -21,6 +22,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-24.04
+    outputs:
+      indexnow: ${{ steps.build.outputs.indexnow }}
     steps:
       - uses: actions/checkout@v4
 
@@ -35,13 +38,18 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y pandoc
 
+      - name: Fetch the page list of the previous publication
+        run: curl -sfL https://en.towardssustainablesociety.org/sidor.json -o previous.json || echo '{}' > previous.json
+
       - name: Build the site
+        id: build
         env:
           TSS_FORRAD: ${{ github.server_url }}/${{ github.repository }}
         run: |
-          python3 tss-sv/bygg/bygg.py texter _site --lang en --sprak | tee buildlog.txt
+          python3 tss-sv/bygg/bygg.py texter _site --lang en --sprak --forra previous.json --indexnow indexnow.json | tee buildlog.txt
           echo '### Build' >> "$GITHUB_STEP_SUMMARY"
           sed 's/^/    /' buildlog.txt >> "$GITHUB_STEP_SUMMARY"
+          if [ -s indexnow.json ]; then echo "indexnow=$(cat indexnow.json)" >> "$GITHUB_OUTPUT"; fi
 
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -56,3 +64,20 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  indexnow:
+    needs: [build, publish]
+    if: needs.build.outputs.indexnow != ''
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Submit changed pages to IndexNow
+        env:
+          SUBMISSION: ${{ needs.build.outputs.indexnow }}
+        run: |
+          sleep 60   # give GitHub Pages time to serve the key file
+          code=$(printf '%s' "$SUBMISSION" | curl -s -o /dev/null -w '%{http_code}' -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' --data-binary @-)
+          count=$(printf '%s' "$SUBMISSION" | python3 -c 'import json,sys; print(len(json.load(sys.stdin)["urlList"]))')
+          echo "### IndexNow" >> "$GITHUB_STEP_SUMMARY"
+          echo "$count pages submitted, response $code (200 or 202 = received)" | tee -a "$GITHUB_STEP_SUMMARY"
+          case "$code" in 200|202) ;; *) exit 1 ;; esac
