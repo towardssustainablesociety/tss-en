@@ -1,3 +1,5 @@
+<!-- description: The nine planetary boundaries in plain language: which ones are crossed, and how they connect to the economy, democracy and a good life for all. -->
+
 Planetary Boundaries is a scientific framework that describes limits for the Earth's stability and resilience. It was developed in 2009 by a group of researchers led by Johan Rockström at the Stockholm Resilience Centre. The framework identifies nine processes in the Earth system that together keep the Earth stable and that are affected by human activity.
 
 The idea is that there is a **safe operating space** for humanity within these boundaries. If human pressure crosses a boundary, the risk increases of changes that could weaken the Earth's capacity to support human life and the development of society. The boundaries are also connected, so that a change in one area can affect other parts of the Earth system.
