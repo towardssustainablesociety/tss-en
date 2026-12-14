@@ -1,3 +1,5 @@
+<!-- description: Why must sustainability always wait? Time pressure in business, councils and daily life, and how security and shared rules make the long term possible. -->
+
 ## Why does sustainability always have to wait?
 
 Because those under pressure deal with whatever is on fire first. "We have to cut costs." "Otherwise we lose our customers." "The economy is bleeding, sustainability will have to come later." "If we say no to the new plant, the municipality loses jobs and tax revenue." Each sentence makes sense to the person saying it. It is not a matter of stupidity or ill will, but of **time pressure**: the threat is close and concrete, while the benefit of changing course lies far away and is shared by many.
