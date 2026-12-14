@@ -22,6 +22,8 @@ In Sweden, the Nya Karolinska hospital in Solna was built and is run in partners
 
 Even the Swedish state usually rents its premises. The police rent their new building in Borlänge from the property company Hemsö on a 15-year lease, which the government approved in 2023. Leases longer than six years require the government's consent, precisely because long leases tie the state. The principle becomes: **competition where switching is easy, ownership where switching is hard.**
 
+The same question applies to artificial intelligence. The largest AI models are owned by a few companies, and anyone who builds their business on one of them may find it hard to switch. Public alternatives already exist. In Switzerland, the federal institutes of technology have developed the language model Apertus on a public supercomputer and published everything: the model, the code and the data it was trained on. The EU has selected 19 so-called AI Factories, public supercomputers for AI, one of them in Sweden. Whether such shared models can keep pace with the private ones is still an open question. A shared model can also save the electricity used when many build the same thing in parallel, but not the electricity used when the models are in use.
+
 ## Does the state manage what it owns better?
 
 No, not automatically. The critics are right that public ownership does not guarantee good management. Public organisations can become sluggish, and politicians can use them for short-term purposes.
@@ -68,6 +70,8 @@ Basic security then does not rest on the price of your home going up, but on eve
 
 - [Resources and Materials – The Ecological System](<../../The Ecological System/Resources and Materials/Resources and Materials.md>)
 
+- [Transition and Opportunities – The Ecological System](<../../The Ecological System/Transition and Opportunities/Transition and Opportunities.md>)
+
 - [A Good Life – The Social and Cultural System](<../../The Social and Cultural System/A Good Life/A Good Life.md>)
 
 - [Living Conditions and Chances – The Social and Cultural System](<../../The Social and Cultural System/Living Conditions and Chances/Living Conditions and Chances.md>)
@@ -91,6 +95,10 @@ Basic security then does not rest on the price of your home going up, but on eve
 - [Ordinance (1993:528) on the provision of premises for state agencies (lagen.nu) (in Swedish)](https://lagen.nu/1993:528)
 
 - [Nobelprize.org, Elinor Ostrom – Facts (2009)](https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/)
+
+- [EPFL, Apertus: a fully open, transparent, multilingual language model (2025)](https://ai.epfl.ch/apertus-a-fully-open-transparent-multilingual-language-model)
+
+- [EuroHPC, EuroHPC JU selects six additional AI Factories (2025)](https://www.eurohpc-ju.europa.eu/eurohpc-ju-selects-six-additional-ai-factories-expand-europes-ai-capabilities-2025-10-10_en)
 
 - [Act (2006:412) on Public Water Services (lagen.nu) (in Swedish)](https://lagen.nu/2006:412)
 

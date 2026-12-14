@@ -22,6 +22,8 @@ Becoming fossil-free is not enough to become sustainable either. Fossil fuels ma
 
 Research therefore increasingly points to demand. The UN's climate panel, the IPCC, judges that changes in how we live, eat and travel could cut emissions by 40–70 per cent by 2050. The point is that people need heat, food and transport, not energy as such. A study from 2020 calculated that a decent life for around ten billion people could be achieved with less than 40 per cent of today's global energy use, if consumption changes and the large gaps narrow.
 
+A current example is artificial intelligence. It is not storing data that requires a lot of electricity, but the computing, both when an AI model is trained and every time it is used. According to the International Energy Agency (IEA), the world's data centres used around 485 terawatt-hours of electricity in 2025, and their use is expected to roughly double by 2030. That is about as much as the whole of Japan uses today, and AI is the most important reason. The energy per AI query is falling fast, but use is growing even faster, and new services such as video generation need many times more electricity per query than text. This is the [rebound effect](<../Resources and Materials/Resources and Materials.md>) again. In addition, several companies and states are building their own models and data centres in parallel so as not to fall behind.
+
 Energy that is expanded without anyone asking what it is for therefore risks keeping the same unsustainable production alive, only with a new source of energy. The question is not only how much energy we can produce, but what we need it for.
 
 ## Is the circular economy enough?
@@ -70,6 +72,8 @@ Technology, fossil-free energy and cycles are needed, but they are not enough on
 
 - [Decisions and Governance – The Democratic System](<../../The Democratic System/Decisions and Governance/Decisions and Governance.md>)
 
+- [Ownership and Basic Security – The Economic System](<../../The Economic System/Ownership and Basic Security/Ownership and Basic Security.md>)
+
 - [Work and Contribution – The Social and Cultural System](<../../The Social and Cultural System/Work and Contribution/Work and Contribution.md>)
 
 - [The UN SDGs – Framework](<../../Framework/The UN SDGs/The UN SDGs.md>)
@@ -87,5 +91,9 @@ Technology, fossil-free energy and cycles are needed, but they are not enough on
 - [IPCC, AR6 WGIII Chapter 5, Demand, services and social aspects of mitigation (2022)](https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter_05.pdf)
 
 - [IIASA, Decent living for all does not have to cost the Earth (2020)](https://iiasa.ac.at/news/oct-2020/decent-living-for-all-does-not-have-to-cost-earth)
+
+- [IEA, Energy and AI (2025)](https://www.iea.org/reports/energy-and-ai)
+
+- [IEA, Key Questions on Energy and AI (2026)](https://www.iea.org/reports/key-questions-on-energy-and-ai)
 
 - [RSM, Final green light for the Nature Restoration Law (2024)](https://www.rsm.global/belgium/en/insights/final-green-light-nature-restoration-law)
