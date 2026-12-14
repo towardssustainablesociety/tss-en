@@ -6,9 +6,9 @@ The SDGs were adopted politically, but they rest on extensive international work
 
 ## Why doesn't TSS call them goals?
 
-Their official name is the Sustainable Development *Goals*. But the word goal can mean very different things, from a goal in football to a project goal. A goal in the ordinary sense has a deliverable, a deadline and someone responsible for getting it done. The SDGs have the year 2030, and each area is followed up with measurable indicators. But nobody is responsible for delivering them, and the work will have to continue long after 2030. That is why TSS calls them sustainability areas. They set a direction rather than a deliverable, and they are what the vision of a sustainable society builds on.
+Because they set a direction, not a deliverable. Their official name is the Sustainable Development *Goals*. But as described on the page [The Vision](<../../../Our Society/The Vision/The Vision.md>), a goal has a deliverable, a deadline and someone responsible for getting it done, while a vision is a direction that no one can say no to. The 17 areas, such as ending poverty, clean water for everyone and halting the loss of biodiversity, are directions of that kind. Work on them will have to continue long after 2030. That is why TSS calls them sustainability areas, and they are what the vision of a sustainable society builds on.
 
-**Agenda 2030** is something else. An agenda is a list of things to be done, and Agenda 2030 is the UN's action plan for the work up to 2030. It has an end date and is therefore more like a project. The difference between a vision and a goal is described on the page [The Vision](<../../../Our Society/The Vision/The Vision.md>), with Sweden's Vision Zero for road safety as an example.
+**Agenda 2030**, on the other hand, is a goal. It is the UN's action plan for how far work in the sustainability areas should have come by 2030. It has a deadline and targets that are followed up with measurable indicators, and the member states have committed to implementing it and reporting on their progress. How far the work has come is described under *How the work is going* further down the page.
 
 ## The SDGs as a basis for TSS
 
