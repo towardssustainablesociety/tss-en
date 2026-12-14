@@ -54,7 +54,7 @@ That is why a problem can rarely be solved in one system at a time. Those who se
 
 Because the faults lie in how the systems work, not in people being bad or stupid. Four patterns recur in all four systems:
 
-- **Short-termism.** Electoral terms, quarterly reports and budget years reward what shows quickly, while the costs come later.
+- **Short-termism.** Electoral terms, quarterly reports and budget years reward what shows quickly, while the costs come later. And those who are insecure can rarely afford to wait, as described in [Time Pressure and Security](<../Society Explorer/The Economic System/Time Pressure and Security/Time Pressure and Security.md>).
 
 - **Externalisation.** Costs are pushed onto others, onto nature, other countries or future generations, and so do not show in the price.
 

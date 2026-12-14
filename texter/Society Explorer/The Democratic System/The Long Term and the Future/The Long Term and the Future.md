@@ -44,6 +44,8 @@ But Sweden has shown that it is possible to make decisions that hold over severa
 
 - [The Vision – Our Society](<../../../Our Society/The Vision/The Vision.md>)
 
+- [Time Pressure and Security – The Economic System](<../../The Economic System/Time Pressure and Security/Time Pressure and Security.md>)
+
 ## External sources
 
 - [The Riksdag, Interpellation 2022/23:18, Political responsibility for the pension system (in Swedish)](https://data.riksdagen.se/dokument/HA1018.html)

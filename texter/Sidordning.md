@@ -36,6 +36,7 @@ The start page Sustainable Society and the other top pages lie side by side in `
     - Ownership and Basic Security
     - Growth and Development
     - Politics and Change
+    - Time Pressure and Security
     - The Economy and the Sustainable Society
   - The Social and Cultural System
     - A Good Life
