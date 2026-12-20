@@ -26,6 +26,8 @@ The nine planetary boundaries concern:
 
 All nine boundaries were assessed for the first time in a scientific review in 2023. At that point six of the nine had been crossed. According to the Planetary Health Check 2025, seven of the nine have now been crossed, since ocean acidification has also passed its boundary. The state of the planet is described in more detail on the page [State of the Planet](<../../The Ecological System/State of the Planet/State of the Planet.md>) in the Ecological System.
 
+![The nine planetary boundaries in 2025: seven are crossed and getting worse (climate change, biodiversity, land use, freshwater, nitrogen and phosphorus flows, novel entities and ocean acidification), two are within the boundary (the ozone layer and air particles)](<The Nine Planetary Boundaries 2026-12-20.png>)
+
 ## Planetary Boundaries in TSS
 
 For TSS, Planetary Boundaries describes a basic condition for the vision of a sustainable society: society's development needs to fit within the planet's ecological limits.
