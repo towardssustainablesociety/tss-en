@@ -52,6 +52,8 @@ Partly, and it is the strongest argument for continued economic growth. Between 
 
 But the picture changes when you count what we consume. Emissions can be counted in two ways. One counts what is emitted within Sweden's borders, even when what is made here is exported. The other counts the emissions from everything Swedes buy, wherever in the world they occur.
 
+![Sweden's emissions in 2024 counted in two ways: 47.5 million tonnes within Sweden's borders, but 79 million tonnes from Swedes' consumption, of which 48 in other countries. Fair share per person: 7.6 tonnes today, 2.5 tonnes in 2030, 1.4 in 2040 and 0.7 in 2050](<Sweden's Emissions 2026-12-20.png>)
+
 | 2024, million tonnes of greenhouse gases | In Sweden | In other countries | Total |
 |---|---|---|---|
 | Emissions within Sweden's borders | 47.5 | – | 47.5 |
