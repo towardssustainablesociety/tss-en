@@ -26,6 +26,8 @@ The levels are not a staircase where the top decides everything. Organisations a
 
 Take the journey to work. It looks like a private choice, but it is decided at every level at once. The example is Swedish, but the pattern is the same everywhere.
 
+![The journey to work is decided at eight levels of society: the household, associations and neighbourhoods, organisations, the municipality, the region, the state, the EU and the world. At every level all four systems are present: ecological, economic, social and democratic](<The Same Question at Eight Levels 2026-12-20.png>)
+
 The household chooses car, bus or bike, and where to live in relation to work. The employer decides whether there is free parking, a bike shed or the option of working from home. The municipality decides where homes and workplaces go and whether there are cycle paths. The region and the municipalities decide how often the bus runs. The state sets the tax on petrol and diesel and decides the tax deduction for travel to work. From 2028 the EU is introducing an emissions cap for fuels used in road transport and heating. And the climate agreements between the world's countries set the goal that all this is meant to lead towards.
 
 At every level all four systems are present: the emissions (ecological), the cost (economic), the habits and what counts as normal (social) and who decides (democratic). What differs is how much room for action there is and how far the consequences reach.
