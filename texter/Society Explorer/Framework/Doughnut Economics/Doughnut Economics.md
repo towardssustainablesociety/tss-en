@@ -6,6 +6,8 @@ The outer edge of the doughnut, the **ecological ceiling**, describes the limits
 
 Between the social foundation and the ecological ceiling lies what Doughnut Economics calls a **safe and just space** for humanity. It is within this space that people can meet their needs while the planet's life-support systems are preserved.
 
+![The doughnut in Doughnut Economics: in the middle the social foundation with basic needs such as food, water, health, education, housing, energy and a say, with shortfall below it; around it the safe and just space; outermost the ecological ceiling with the nine planetary boundaries, with overshoot above it](<The Doughnut 2026-12-20.png>)
+
 ## Doughnut Economics in TSS
 
 In TSS, Doughnut Economics complements the UN SDGs and Planetary Boundaries in the Framework. The SDGs help describe which areas sustainable development of society needs to cover. Planetary Boundaries describes the ecological conditions that need to be respected. Doughnut Economics ties the social and ecological dimensions together and shows the space between them.
