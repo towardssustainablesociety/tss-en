@@ -34,7 +34,7 @@ That is part of the explanation for why democracy is good at changing its leader
 
 Sometimes quick decisions are needed, and the objection has a point. When everything has to be negotiated and scrutinised, things move slowly, and some crises do not wait.
 
-But experience shows that power without a counterweight rarely stops where it was meant to. According to the research institute V-Dem, around 72 per cent of the world's population live in autocracies, and in 2024 autocracies outnumbered democracies for the first time in 20 years. Leaders there can act quickly, but nobody can stop them when they are wrong. Democracy's slowness is the price of being able to discover mistakes and correct them.
+But experience shows that power without a counterweight rarely stops where it was meant to. According to the research institute V-Dem, around 74 per cent of the world's population live in autocracies, and autocracies outnumber democracies. Leaders there can act quickly, but nobody can stop them when they are wrong. Democracy's slowness is the price of being able to discover mistakes and correct them.
 
 ## So what is the answer, really?
 
@@ -62,4 +62,4 @@ But a system built so that nobody can do too much also becomes a system where no
 
 - [Act (2026:1459) on Transparency in Communication Intended to Influence Political Decisions (lagen.nu) (in Swedish)](https://lagen.nu/2026:1459)
 
-- [Democracy Without Borders, Autocracies outnumber democracies for the first time in 20 years: V-Dem (2025)](https://www.democracywithoutborders.org/36317/autocracies-outnumber-democracies-for-the-first-time-in-20-years-v-dem/)
+- [V-Dem, Democracy Report 2026: Unraveling the Democratic Era? (University of Gothenburg, 2026)](https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf)

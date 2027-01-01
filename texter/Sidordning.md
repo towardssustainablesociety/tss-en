@@ -15,6 +15,8 @@ The start page Sustainable Society and the other top pages lie side by side in `
     - Participation and Influence
     - Rights and Responsibilities
     - Knowledge and Public Debate
+    - Journalism and the Media
+    - Democratic Resilience
     - Decisions and Governance
     - The Long Term and the Future
     - Democracy and the Sustainable Society
@@ -49,6 +51,7 @@ The start page Sustainable Society and the other top pages lie side by side in `
     - The Social System and the Sustainable Society
   - People
     - Levels of Society
+    - Sustainable Freedom
   - Framework
     - The UN SDGs
     - Doughnut Economics

@@ -12,15 +12,9 @@ The basic idea is the **rule of law**: public power is exercised under the law. 
 
 ## How hard is it to change the constitution?
 
-In Sweden, harder than an ordinary law, but not especially hard. The Riksdag must make two identical decisions with a general election in between, and the proposal must have been put forward at least nine months before the election. Voters thus get a chance to react.
+In Sweden, harder than an ordinary law, and soon harder than today. The Riksdag must make two identical decisions with a general election in between, and the proposal must have been put forward at least nine months before the election. Voters thus get a chance to react.
 
-But a simple majority is enough both times. Swedish protection therefore rests largely on tradition and political culture, and this has led to a debate about whether the protection needs to be strengthened. Many other countries require a qualified majority or a referendum.
-
-## How quickly can a democracy be dismantled?
-
-Faster than people think, and rarely by force. According to the research institute V-Dem, around 72 per cent of the world's population live in autocracies, and in 2024 autocracies outnumbered democracies for the first time in 20 years.
-
-The usual pattern today is not coups. It is elected leaders who step by step take control of courts, media and electoral authorities, often entirely within the law. That is why independent institutions matter so much. They are not obstacles to democracy, but what allows it to continue.
+Until now a simple majority has been enough both times, and the protection has largely rested on tradition and political culture. From 1 April 2027, at least half of the members of the Riksdag must vote yes the first time and at least two thirds the second time. The independence of the courts is strengthened at the same time. Many other countries already require a qualified majority or a referendum.
 
 ## Do future generations have any rights?
 
@@ -40,7 +34,7 @@ But in the Dutch case, the court did not decide how emissions should be cut. It 
 
 Rights and the rule of law are democracy's safety net. They stop a majority from abolishing democracy, and they mean that whoever loses an election can trust that they will get another chance.
 
-But the protection is fragile if it rests only on tradition, and it does not yet cover those who will live longest with the consequences of today's decisions. That is where courts in other countries have begun to move the line.
+In Sweden the protection of the constitution is being strengthened in 2027, but it does not yet cover those who will live longest with the consequences of today's decisions. That is where courts in other countries have begun to move the line. How a democracy can be weakened, and recover, is described in [Democratic Resilience](<../Democratic Resilience/Democratic Resilience.md>).
 
 **The question is not only which rights we have today, but whether they are enough to protect those who come after us.**
 
@@ -58,7 +52,7 @@ But the protection is fragile if it rests only on tradition, and it does not yet
 
 - [Lawline, Why is it hard to change a fundamental law? (2020) (in Swedish)](https://www.lawline.se/answers/varfor-ar-det-svart-att-andra-en-grundlag-1)
 
-- [Democracy Without Borders, Autocracies outnumber democracies for the first time in 20 years: V-Dem (2025)](https://www.democracywithoutborders.org/36317/autocracies-outnumber-democracies-for-the-first-time-in-20-years-v-dem/)
+- [The Riksdag, Enhanced protection of democracy and the independence of the courts (2026)](https://www.riksdagen.se/en/news/articles/2026/nov/4/enhanced-protection-of-democracy-and-the_cmsecf18a39-2b79-40c2-811c-7ac93b163142en/)
 
 - [International IDEA, Urgenda Foundation v State of the Netherlands (Supreme Court, 2019)](https://www.idea.int/cases/urgenda-foundation-v-state-netherlands-supreme-court-2019)
 

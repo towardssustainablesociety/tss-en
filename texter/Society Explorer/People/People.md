@@ -10,7 +10,7 @@ That is why society cannot be understood without understanding people, nor peopl
 
 More than we usually think. The societal systems decide what **living conditions** we have and how much **room for action** we have, meaning what we can actually choose between.
 
-Nature gives us food, water and a climate to live in. The economy decides which jobs exist and what things cost. Norms and culture affect what we see as a successful life. Laws and political decisions determine what rights we have and who gets to take part in deciding.
+Nature gives us food, water and a climate to live in. The economy decides which jobs exist and what things cost. Norms and culture affect what we see as a successful life. Laws and political decisions determine what rights we have and who gets to take part in deciding. What the freedom to choose rests on, and where it ends, is described in [Sustainable Freedom](<Sustainable Freedom/Sustainable Freedom.md>).
 
 Two people with the same abilities can therefore have very different lives depending on where and when they are born. That is described in more detail in [Living Conditions and Chances](<../The Social and Cultural System/Living Conditions and Chances/Living Conditions and Chances.md>) in the Social and Cultural System.
 

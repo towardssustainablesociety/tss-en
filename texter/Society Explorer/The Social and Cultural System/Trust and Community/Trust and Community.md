@@ -26,7 +26,7 @@ It becomes harder when disagreement turns into suspicion and other groups start 
 
 Where our choices harm others. We want to be able to choose how we live, what we believe and which communities we seek out. But freedom for one group must not mean that others are forced to submit. Tradition, culture or conviction can never justify violence, coercion or denying someone their basic rights.
 
-At the same time, rules can restrict more than necessary. A society that tries to steer people's lives in detail crowds out diversity and personal responsibility. Shared rules therefore need to be justified, open to scrutiny and changeable when they have unreasonable consequences.
+At the same time, rules can restrict more than necessary. A society that tries to steer people's lives in detail crowds out diversity and personal responsibility. Shared rules therefore need to be justified, open to scrutiny and changeable when they have unreasonable consequences. More about the limits of freedom can be found in [Sustainable Freedom](<../../People/Sustainable Freedom/Sustainable Freedom.md>).
 
 ## Don't large differences make it harder to trust each other?
 

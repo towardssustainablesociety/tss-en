@@ -26,7 +26,7 @@ The platforms amplify this, because they earn money from attention and show what
 
 They struggle to be heard. News is about what happened today, and conflicts, scandals and clear-cut disputes get most attention. Slow processes such as the loss of biodiversity, growing debts or an ageing population rarely become news until they become crises.
 
-That is why the debate is dominated by individual statements rather than by choices of direction. Assumptions such as that the economy must always grow, or that more jobs are always a goal, are rarely examined, because they are not news. Independent journalism, public service broadcasting and adult popular education (*folkbildning*) therefore have a special task: to make room for the bigger picture.
+That is why the debate is dominated by individual statements rather than by choices of direction. Assumptions such as that the economy must always grow, or that more jobs are always a goal, are rarely examined, because they are not news. Independent journalism, public service broadcasting and adult popular education (*folkbildning*) therefore have a special task: to make room for the bigger picture. How journalism can be funded and work is described in [Journalism and the Media](<../Journalism and the Media/Journalism and the Media.md>).
 
 ## Isn't it dangerous to let experts decide what is true?
 
